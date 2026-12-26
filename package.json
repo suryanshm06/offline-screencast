@@ -1,0 +1,30 @@
+{
+  "name": "offline-screencast",
+  "version": "1.0.0",
+  "description": "Offline screencast without using internet",
+  "keywords": [],
+  "homepage": "https://github.com/suryanshm06/offline-screencast#readme",
+  "bugs": {
+    "url": "https://github.com/suryanshm06/offline-screencast/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suryanshm06/offline-screencast.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bonjour-service": "^1.4.4",
+    "express": "^5.3.0",
+    "screenshot-desktop": "^1.15.8",
+    "sharp": "^0.35.6",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {}
+}
